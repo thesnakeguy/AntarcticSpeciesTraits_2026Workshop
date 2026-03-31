@@ -1,2 +1,3 @@
-# List of attributes that is available for VME taxa / SCARFISH fishes list
-**Website:** <https://www.marinespecies.org/>
+# This repo contains:
+- Code to get attributes by species names / APHIA ID
+- Output in the form of html reactable tables for VME indicator taxons and SCARFISH fishes
